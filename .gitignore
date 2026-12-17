@@ -1,0 +1,13 @@
+# Python / Conda
+__pycache__/
+*.py[cod]
+*.env
+.env
+
+# Node / Vite
+node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+.vscode/
