@@ -17,7 +17,7 @@ import ChatPanel from './components/ChatPanel'
 import ProfilePanel from './components/ProfilePanel'
 import LoginScreen from './components/LoginScreen'
 
-const API_BASE = 'http://127.0.0.1:8000'
+const API_BASE = import.meta.env.VITE_API_BASE || 'http://127.0.0.1:8000'
 
 const CROPS = ['potato', 'rice', 'wheat', 'maize', 'tomato', 'mustard']
 const GROWTH_STAGES = ['sowing', 'vegetative', 'flowering', 'fruiting', 'harvest']
