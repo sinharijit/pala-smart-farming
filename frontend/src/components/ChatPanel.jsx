@@ -70,7 +70,8 @@ export default function ChatPanel({ crop }) {
   }
 
   return (
-    <section className="mt-8 rounded-2xl border border-emerald-900/40 bg-[#15201c] shadow-sm">
+    // <section className="mt-8 rounded-2xl border border-emerald-900/40 bg-[#15201c] shadow-sm">
+    <section className="mt-8 rounded-3xl border border-white/15 bg-[#0e2018]/20 shadow-[0_20px_60px_rgba(0,0,0,0.35)] backdrop-blur-md">
       {/* Header */}
       <div className="flex items-center gap-2 border-b border-emerald-900/40 px-6 py-4">
         <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-900/50 text-emerald-400">
